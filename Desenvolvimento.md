@@ -20,3 +20,12 @@ Sendo apresentada após a seleção de um dos filmes do catálogo. Possui um car
 Sendo acessada pelo banner na tela de filmes, esta tela possui uma explicação detalhada sobre a história do cenário brasileiro de terror. Ao fim da tela, o usuário pode ver 3 filmes nacionais em destaque.
 
 ![68c862bb-ec1c-4ad3-b208-37f5817aa27c](https://github.com/user-attachments/assets/7c719b0d-12d0-449a-8a59-a7ca34ca4356)
+
+# NAVEGAÇÃO EXTERNA
+Para a parte de consultas fora do aplicativo, ao fim de cada tela de filme, é possível clicar no simbolo do IMDB ou Rotten Tomatoes para ser direcionado às respectivas páginas do filme que está sendo visualizado no momento.
+
+A funcionalidade de navegação externa no Flutter, que possibilita a abertura de recursos fora do aplicativo, como páginas da web, links do WhatsApp, endereços de e-mail ou números telefônicos, é implementada através do pacote url_launcher. Este pacote capacita o aplicativo a interagir com outros aplicativos instalados no dispositivo, como o navegador de internet, o discador telefônico ou o cliente de e-mail.
+
+Para integrar essa funcionalidade, o primeiro passo é declarar o pacote url_launcher no arquivo de configuração pubspec.yaml do projeto Flutter. Posteriormente, é necessário importar o pacote no código Dart utilizando a declaração import 'package:url_launcher/url_launcher.dart';.
+
+A ação de navegar para o recurso externo é realizada através da função launchUrl(), que requer um objeto Uri como parâmetro. Este objeto Uri é criado utilizando o método Uri.parse() e a string da URL desejada, por exemplo, Uri.parse("https://exemplo.com").
