@@ -10,3 +10,13 @@ Essa página é apresentada após a página de início, possui diversos tipos de
 ![ffaf9017-bdcd-47da-a2ca-6f431cc64fa3](https://github.com/user-attachments/assets/3ad91607-0400-4560-a66a-fb23ea2f089d)
 
 para saber sobre os widgets utilizados acesse esse link: *link para a lista de widgets
+
+# VISUALIZAR FILMES
+Sendo apresentada após a seleção de um dos filmes do catálogo. Possui um carrosel no topo da tela com imagens da obra, logo em seguida é possível ver suas categorias e subgeneros. O foco principal da tela é a sinopse estática do filme, que é seguida pela sessão de elenco e produção. Ao fim da página, é possível acessar os sites do Rotten Tomatoes e do IMDB para o usuário visualizar as avaliações sobre a obra.
+
+![0d570e16-8719-414a-aca0-f56567afd4af](https://github.com/user-attachments/assets/19cc8975-470a-4d98-9710-09fe3364421a)
+
+# A HISTÓRIA DO TERROR NACIONAL
+Sendo acessada pelo banner na tela de filmes, esta tela possui uma explicação detalhada sobre a história do cenário brasileiro de terror. Ao fim da tela, o usuário pode ver 3 filmes nacionais em destaque.
+
+![68c862bb-ec1c-4ad3-b208-37f5817aa27c](https://github.com/user-attachments/assets/7c719b0d-12d0-449a-8a59-a7ca34ca4356)
