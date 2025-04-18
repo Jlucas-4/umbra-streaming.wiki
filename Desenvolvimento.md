@@ -9,7 +9,7 @@ Essa página é apresentada após a página de início, possui diversos tipos de
 
 ![ffaf9017-bdcd-47da-a2ca-6f431cc64fa3](https://github.com/user-attachments/assets/3ad91607-0400-4560-a66a-fb23ea2f089d)
 
-para saber sobre os widgets utilizados acesse esse link: *link para a lista de widgets
+para saber sobre os widgets utilizados acesse esse link:(https://github.com/Jlucas-4/umbra-streaming/wiki/Lista-de-widgets)
 
 # VISUALIZAR FILMES
 Sendo apresentada após a seleção de um dos filmes do catálogo. Possui um carrosel no topo da tela com imagens da obra, logo em seguida é possível ver suas categorias e subgeneros. O foco principal da tela é a sinopse estática do filme, que é seguida pela sessão de elenco e produção. Ao fim da página, é possível acessar os sites do Rotten Tomatoes e do IMDB para o usuário visualizar as avaliações sobre a obra.
